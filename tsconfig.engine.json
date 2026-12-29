@@ -1,0 +1,6 @@
+{
+  "//": "The engine and AI must run without a DOM (tests, sim, a future server). This config has no DOM lib, so any DOM use fails to typecheck.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "lib": ["ES2022"], "types": [] },
+  "include": ["src/engine", "src/ai"]
+}
